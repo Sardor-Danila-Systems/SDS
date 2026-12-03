@@ -181,7 +181,7 @@ go in `images[]` and appear as the case study's PRODUCT section.
 
 ## Things to fill in
 
-- `lib/site.ts` — production URL (`https://sds.uz`) and email (`hello@sds.uz`).
+- `lib/site.ts` — production URL (`https://sd-s.uz`) and email (`hello@sds.uz`).
 - `Project.technologies` in `data/projects.ts` is intentionally empty for every
   project. Fill it in and the case study's TECHNOLOGY section appears by itself;
   until then only the studio-level stack on the about page is stated, because we
