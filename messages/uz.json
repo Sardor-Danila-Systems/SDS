@@ -2,7 +2,7 @@
   "Meta": {
     "home": {
       "title": "Biznes uchun raqamli mahsulotlar",
-      "description": "Sardor & Danila Systems — veb-platformalar, mobil ilovalar, CRM, ERP, WMS va biznes-jarayonlarni avtomatlashtirish."
+      "description": "SDS (Sardor & Danila Systems) — Samarqanddagi dasturlash studiyasi: saytlar, mobil ilovalar, CRM, ERP, WMS, Telegram-botlar va sunʼiy intellekt agentlari. Butun Oʻzbekiston boʻylab."
     },
     "projects": {
       "title": "Loyihalar",
@@ -111,12 +111,12 @@
   "Commercial": {
     "label": "Jamoa tajribasi",
     "title": "Jamoaning tijorat tajribasi",
-    "subtitle": "Dotlabs tarkibida biz ishlab chiqqan loyihalar.",
+    "subtitle": "Jamoamiz full-stack dasturlashni olib borgan yirik tijorat loyihalari.",
     "projectLabel": "Loyiha",
     "roleLabel": "Rol",
     "linkLabel": "Sayt",
-    "disclaimer": "Bu loyihalar jamoaga Dotlabs orqali topshirilgan. Biz ularni toʻliq ishlab chiqishda qatnashganmiz. SDS shartnoma boʻyicha bevosita ijrochi boʻlmagan.",
-    "caseNote": "Loyiha jamoa tomonidan Dotlabs tarkibida ishlab chiqilgan, biz full-stack ishlab chiqishga javob berganmiz. Bu jamoaning tijorat tajribasi, SDS buyurtmachi boʻlgan loyiha emas."
+    "disclaimer": "Bu loyihalarni jamoa hamkor studiya orqali pudrat asosida ishlab chiqqan: biz ularni toʻliq ishlab chiqishda qatnashganmiz, buyurtmachi bilan shartnoma SDSda boʻlmagan.",
+    "caseNote": "Loyiha jamoa tomonidan hamkor studiya orqali pudrat asosida ishlab chiqilgan, biz full-stack ishlab chiqishga javob berganmiz. Buyurtmachi bilan shartnoma SDSda boʻlmagan."
   },
   "Footer": {
     "tagline": "Biznes uchun raqamli mahsulotlar ishlab chiqish.",
@@ -153,9 +153,9 @@
       "biznes ishlaydigan vositalarni",
       "yaratamiz."
     ],
-    "body": "SDS — kichik dasturchilar jamoasi. Biznes vazifasini olamiz, unga mos tizimni loyihalaymiz va ishga tushirishgacha olib boramiz.",
+    "body": "SDS — Samarqanddagi dasturlash studiyasi. Biznes uchun saytlar, mobil ilovalar, CRM, ERP, WMS, Telegram-botlar va sunʼiy intellekt agentlarini yaratamiz: vazifa va prototipdan ishga tushirish va qoʻllab-quvvatlashgacha.",
     "teamLabel": "Jamoa",
-    "team": "Sardor va Danila — full-stack dasturchilar.",
+    "team": "6 kishilik jamoa: loyiha boshqaruvi, full-stack va mobil dasturlash, kontent va video. Asoschilar — Sardor va Danila.",
     "stackLabel": "Stek"
   },
   "Contact": {

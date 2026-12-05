@@ -2,7 +2,7 @@
   "Meta": {
     "home": {
       "title": "Digital products for business",
-      "description": "Sardor & Danila Systems — web platforms, mobile apps, CRM, ERP, WMS and business process automation."
+      "description": "SDS (Sardor & Danila Systems) is a software development studio in Samarkand: websites, mobile apps, CRM, ERP, WMS, Telegram bots and AI agents for businesses across Uzbekistan."
     },
     "projects": {
       "title": "Projects",
@@ -111,12 +111,12 @@
   "Commercial": {
     "label": "Team experience",
     "title": "The team's commercial experience",
-    "subtitle": "Projects we developed as part of Dotlabs.",
+    "subtitle": "Large commercial projects where our team led full-stack development.",
     "projectLabel": "Project",
     "roleLabel": "Role",
     "linkLabel": "Site",
-    "disclaimer": "These projects came to the team through Dotlabs. We took part in building them end to end. SDS was not the contracting party.",
-    "caseNote": "This project was developed by the team as part of Dotlabs, where we handled full-stack development. It is the team's commercial experience, not a project contracted to SDS."
+    "disclaimer": "The team built these projects as a subcontractor through a partner studio: we took part in building them end to end, and SDS was not the contracting party.",
+    "caseNote": "The team built this project as a subcontractor through a partner studio and handled full-stack development. SDS was not the contracting party."
   },
   "Footer": {
     "tagline": "Digital product development for business.",
@@ -153,9 +153,9 @@
       "we build the tools a business",
       "actually runs on."
     ],
-    "body": "SDS is a small development team. We take a business problem, design a system around it and carry it through to launch.",
+    "body": "SDS is a software development studio based in Samarkand, Uzbekistan. We build websites, mobile apps, CRM, ERP, WMS, Telegram bots and AI agents for businesses — from the brief and prototype through launch and support.",
     "teamLabel": "Team",
-    "team": "Sardor and Danila — full-stack developers.",
+    "team": "A team of six: project management, full-stack and mobile development, content and video. Founded by Sardor and Danila.",
     "stackLabel": "Stack"
   },
   "Contact": {

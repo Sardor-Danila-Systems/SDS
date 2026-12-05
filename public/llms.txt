@@ -1,0 +1,37 @@
+# SDS — Sardor & Danila Systems
+
+> SDS is a software development studio in Samarkand, Uzbekistan. It builds websites, mobile apps (iOS and Android), CRM, ERP and WMS systems, Telegram bots and AI agents for businesses across Uzbekistan. Site: https://sd-s.uz
+
+## About
+- Based in Samarkand, works with clients across Uzbekistan; meets clients in person in Samarkand.
+- Team of six: project management, full-stack and mobile development, content and video. Founded by Sardor and Danila.
+- Languages: Uzbek, Russian, English.
+- Works from a business problem: brief, prototype, development, launch and support.
+
+## Services
+- Websites and web platforms: corporate sites, landing pages, catalogs, marketplaces, client portals, admin panels, SaaS.
+- Mobile apps for iOS and Android from one codebase, published to the App Store and Google Play.
+- CRM and ERP: sales, finance, documents, roles and access, reports.
+- WMS: warehouse stock, goods movement, warehouse operations.
+- Telegram bots and AI agents that answer clients, take orders and help sales teams.
+- Business process automation and integrations.
+
+## Own products and projects
+- Oson Uy (https://www.oson-uy.uz): real estate platform for new buildings in Uzbekistan, with a mobile app and a CRM for developers.
+- KidsCity.uz, EVRO PLAZA and other client projects: https://sd-s.uz/ru/#projects
+- Live demos by industry (restaurants, clinics, schools, hotels, shops, logistics): https://sds-demo-web-devs-group.vercel.app/demos/
+
+## Contacts
+- Telegram: https://t.me/sardor_danila_systems
+- Instagram: https://www.instagram.com/sardor_danila_systems/
+- Phone: +998 88 392-88-11
+
+---
+
+# SDS — Sardor & Danila Systems (RU)
+
+SDS — студия разработки в Самарканде. Делает для бизнеса по всему Узбекистану сайты, мобильные приложения, CRM, ERP, WMS, Telegram-ботов и ИИ-агентов. Команда из 6 человек, основатели — Sardor и Danila. Встречи с клиентами — лично в Самарканде. Собственный продукт — платформа новостроек Oson Uy (сайт, приложение, CRM застройщика). Связь: Telegram @sardor_danila_systems, +998 88 392-88-11, https://sd-s.uz
+
+# SDS — Sardor & Danila Systems (UZ)
+
+SDS — Samarqanddagi dasturlash studiyasi. Butun Oʻzbekiston boʻylab biznes uchun saytlar, mobil ilovalar, CRM, ERP, WMS, Telegram-botlar va sunʼiy intellekt agentlarini yaratadi. 6 kishilik jamoa, asoschilar — Sardor va Danila. Oʻz mahsuloti — Oson Uy yangi uylar platformasi. Aloqa: Telegram @sardor_danila_systems, +998 88 392-88-11, https://sd-s.uz
