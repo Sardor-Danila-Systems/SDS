@@ -241,6 +241,35 @@ export async function readCrm(): Promise<CrmData> {
   }
 }
 
+/**
+ * Only the team (`crm_users`) — for sign-in and session checks. `readCrm`
+ * reads every CRM table; checking who is signed in needs one of them, and it
+ * runs on every admin request and every Jarvis call.
+ */
+export async function readCrmUsers(): Promise<CrmData["users"]> {
+  if (driver() === "file") return (await readCrm()).users;
+
+  const spec = TABLES.find((t) => t.prop === "users");
+  if (!spec) return (await readCrm()).users;
+  const read = async () =>
+    ((await getSql().query(`select * from ${spec.table} order by seq`)) as Record<string, unknown>[]).map(
+      (row) => fromRow(spec, row),
+    ) as unknown as CrmData["users"];
+
+  try {
+    try {
+      return await read();
+    } catch (error) {
+      if (!isMissingTable(error)) throw error;
+      await ensureSchema();
+      return await read();
+    }
+  } catch {
+    // Same as readCrm: a failed read is an empty team, never memoised.
+    return [...emptyCrmData.users];
+  }
+}
+
 /*
   Mutations run one at a time.
 
