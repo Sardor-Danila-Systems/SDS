@@ -4,7 +4,7 @@ import { SignJWT, jwtVerify } from "jose";
 import { cookies, headers } from "next/headers";
 import { ROLES, type Role, type User } from "@/types/crm";
 import { can } from "./crm/rbac";
-import { readCrm, mutateCrm } from "./crm/store";
+import { readCrmUsers, mutateCrm } from "./crm/store";
 
 const COOKIE_NAME = "admin_session";
 const secret = new TextEncoder().encode(
@@ -86,7 +86,7 @@ export const getSessionUser = cache(async function getSessionUser(): Promise<Ses
 
     // A deactivated account must stop working now, not when its cookie
     // expires, and a changed role applies on the next request.
-    const { users } = await readCrm();
+    const users = await readCrmUsers();
     const stored = users.find((u) => u.id === session.id);
     if (!stored?.active) return null;
     return { ...session, name: stored.name, role: stored.role };
@@ -121,7 +121,7 @@ async function jarvisSession(authorization: string): Promise<SessionUser | null>
   if (!safeEqual(digest, expected)) return null;
 
   const login = (process.env.JARVIS_LOGIN ?? "jarvis").trim().toLowerCase();
-  const { users } = await readCrm();
+  const users = await readCrmUsers();
   const account = users.find((u) => u.login.toLowerCase() === login) ?? (await createJarvisAccount(login));
   if (!account.active) return null;
   return { id: account.id, name: account.name, login: account.login, role: account.role };
@@ -227,7 +227,7 @@ export async function authenticate(
     return bootstrapAdmin();
   }
 
-  const { users } = await readCrm();
+  const users = await readCrmUsers();
   const wanted = login.trim().toLowerCase();
   const user = users.find((u) => u.login.toLowerCase() === wanted && u.active);
   if (!user?.passwordHash || !user.passwordSalt) return null;
@@ -247,7 +247,7 @@ export async function verifyUserPassword(user: User, password: string) {
 
 /** Everyone who can own a record — the bootstrap admin included. */
 export async function listAssignableUsers(): Promise<SessionUser[]> {
-  const { users } = await readCrm();
+  const users = await readCrmUsers();
   return [
     bootstrapAdmin(),
     ...users
